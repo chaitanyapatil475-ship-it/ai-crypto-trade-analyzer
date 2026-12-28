@@ -1,0 +1,6 @@
+Open http://localhost:3000/register to create an account
+Log in at http://localhost:3000/login
+You'll land on the main dashboard with live Binance market data
+Default Admin Account (from seed):
+Email: admin@cryptoanalyzer.com
+Password: admin123456
